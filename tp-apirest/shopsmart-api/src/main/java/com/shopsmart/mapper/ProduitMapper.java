@@ -1,0 +1,30 @@
+package com.shopsmart.mapper;
+
+import com.shopsmart.dto.ProduitRequestDTO;
+import com.shopsmart.dto.ProduitResponseDTO;
+import com.shopsmart.entity.Produit;
+import org.springframework.stereotype.Component;
+
+@Component
+public class ProduitMapper {
+
+    public Produit toEntity(ProduitRequestDTO dto) {
+        Produit produit = new Produit();
+        copy(dto, produit);
+        return produit;
+    }
+
+    public void copy(ProduitRequestDTO dto, Produit produit) {
+        produit.setReference(dto.reference());
+        produit.setNom(dto.nom());
+        produit.setDescription(dto.description());
+        produit.setPrix(dto.prix());
+        produit.setStock(dto.stock());
+        produit.setCategorie(dto.categorie());
+    }
+
+    public ProduitResponseDTO toResponse(Produit p) {
+        return new ProduitResponseDTO(p.getId(), p.getReference(), p.getNom(),
+                p.getDescription(), p.getPrix(), p.getStock(), p.getCategorie());
+    }
+}
