@@ -1,0 +1,30 @@
+Paiement par carte bancaire : vérification du numéro...
+Paiement CB validé pour 136.8 €
+BDD -> commande enregistrée pour Amina
+--- FACTURE ---
+Client : Amina
+Produit : Casque Bluetooth (ELECTRONIQUE) x3
+Total HT : 120.0 €
+Total TTC : 136.8 €
+EMAIL -> à Amina : votre commande de Casque Bluetooth est confirmée (136.8 €)
+LOG -> Amina a commandé Casque Bluetooth (CB) le 2026-12-19
+Paiement par PayPal : redirection vers PayPal...
+Paiement PayPal validé pour 32.4 €
+BDD -> commande enregistrée pour Karim
+--- FACTURE ---
+Client : Karim
+Produit : T-shirt ShopSmart (VETEMENT) x2
+Total HT : 30.0 €
+Total TTC : 32.4 €
+EMAIL -> à Karim : votre commande de T-shirt ShopSmart est confirmée (32.4 €)
+LOG -> Karim a commandé T-shirt ShopSmart (PAYPAL) le 2026-12-19
+Paiement par virement : génération des coordonnées bancaires...
+Virement en attente de confirmation pour 49.6272 €
+BDD -> commande enregistrée pour Sofia
+--- FACTURE ---
+Client : Sofia
+Produit : Panier de fruits (ALIMENTAIRE) x6
+Total HT : 48.0 €
+Total TTC : 49.6272 €
+EMAIL -> à Sofia : votre commande de Panier de fruits est confirmée (49.6272 €)
+LOG -> Sofia a commandé Panier de fruits (VIREMENT) le 2026-12-19

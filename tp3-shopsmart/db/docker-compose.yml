@@ -1,0 +1,20 @@
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: shopsmart_tp_mysql
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: root_pwd
+      # La base, la table et l'utilisateur applicatif "shopsmart" sont
+      # créés par schema.sql (monté ci-dessous), pas par les variables
+      # MYSQL_DATABASE/MYSQL_USER — pour garder l'authentification en
+      # mysql_native_password, plus compatible avec tous les drivers
+      # JDBC (voir README).
+    ports:
+      - "3306:3306"
+    volumes:
+      - ./schema.sql:/docker-entrypoint-initdb.d/schema.sql:ro
+      - shopsmart_tp_data:/var/lib/mysql
+
+volumes:
+  shopsmart_tp_data:
