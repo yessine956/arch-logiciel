@@ -1,0 +1,6 @@
+target/
+.settings/
+.project
+.classpath
+*.launch
+src/main/resources/db.properties
